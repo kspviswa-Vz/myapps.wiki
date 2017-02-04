@@ -3,6 +3,8 @@ Note : Replaced `localhost` with controller IP if accessing from outside system.
 
 Select _**Sample app REST API**_ from the drop down.
 
+![](https://cloud.githubusercontent.com/assets/25103024/22621003/0fddac80-eb3f-11e6-940c-2293496196ba.png)
+
 Click _**Zmq : Sample Web Resource**_ to know list of REST URI endpoints available for this application.
 
 
