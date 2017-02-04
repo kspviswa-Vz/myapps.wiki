@@ -23,6 +23,8 @@ Hit '<ctrl-d>' or type 'system:shutdown' or 'logout' to shutdown ONOS.
 
 `onos> app activate com.vz.onosproject.zeromqprovider`
 
+_**### Note : Server is listening in port 7900**_
+
 ### De-Activating app
 
 `onos> app deactivate com.vz.onosproject.zeromqprovider`
